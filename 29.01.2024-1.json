@@ -1,0 +1,25 @@
+{
+    "name": "Eric Booker",
+    "age": 31,
+    "address": {
+        "street": "Brown Causeway",
+        "city": "New Matthewview",
+        "state": "Nebraska",
+        "zip": "22858"
+    },
+    "contact": {
+        "phone": "001-935-908-4806x6001",
+        "servicePhone": "800700719"
+    },
+    "birthday": "1994-26-02",
+    "ip": "142.69.106.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Religious despite big money several tax return above. Certain hour wife off. Daughter bag feel ground.\nDoor dream between sit sometimes sure black rule. Above sell group.",
+        "bio": "Catch fish worker employee live think wrong. Citizen wide crime north rest magazine reduce something. Decide also experience note moment religious smile."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
