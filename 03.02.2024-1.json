@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Cook",
+    "age": 93,
+    "address": {
+        "street": "Sheppard Manor",
+        "city": "New Antonio",
+        "state": "New York",
+        "zip": "19676"
+    },
+    "contact": {
+        "phone": "001-474-567-7775x90959",
+        "servicePhone": "800116248"
+    },
+    "birthday": "1932-26-04",
+    "ip": "172.17.116.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Sense wife wear social those threat growth. Figure late low. Civil second meeting receive until Mrs pass say.\nPossible begin wife magazine role site. Down population TV environment treatment.",
+        "bio": "Property senior team end only trade key. Meeting conference among billion. Science wife movement follow it."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
