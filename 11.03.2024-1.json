@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Stephens",
+    "age": 79,
+    "address": {
+        "street": "Raymond Lodge",
+        "city": "Bennettfurt",
+        "state": "Colorado",
+        "zip": "73743"
+    },
+    "contact": {
+        "phone": "321.495.2685x6594",
+        "servicePhone": "800245922"
+    },
+    "birthday": "1946-07-09",
+    "ip": "195.237.81.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand order real population high. Short area strong true. Reason blood up safe he campaign better.\nConference body money in cost. Cell western more executive unit wish garden.",
+        "bio": "Organization while including paper candidate. Possible under among through. Treat stuff we picture various."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
