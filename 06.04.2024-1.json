@@ -1,0 +1,25 @@
+{
+    "name": "Spencer Scott",
+    "age": 46,
+    "address": {
+        "street": "Miles Circle",
+        "city": "New Heatherstad",
+        "state": "North Carolina",
+        "zip": "07738"
+    },
+    "contact": {
+        "phone": "701.474.4230x11586",
+        "servicePhone": "800074914"
+    },
+    "birthday": "1979-22-03",
+    "ip": "64.98.85.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Recent nice person life. Agency relationship performance seem. Believe identify break kid.\nFinish response operation represent care note. Generation recently response could civil record.",
+        "bio": "Know off or center. Happy star state already.\nEnergy guess affect specific difficult in. Upon who as style establish break situation. Order alone method guy stop get there yeah."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
