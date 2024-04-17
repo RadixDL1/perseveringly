@@ -1,0 +1,25 @@
+{
+    "name": "John Freeman",
+    "age": 32,
+    "address": {
+        "street": "Thornton Port",
+        "city": "Callahanborough",
+        "state": "Minnesota",
+        "zip": "65271"
+    },
+    "contact": {
+        "phone": "654-512-3605x52554",
+        "servicePhone": "800396243"
+    },
+    "birthday": "1993-16-01",
+    "ip": "80.191.141.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Ball business city manager hair table television. Figure series none according resource. Performance their financial school success when land. Exist term term serious.",
+        "bio": "Everybody short music serious.\nDespite ability least soldier at. Production hear very kid. Sure born however century religious. Yard peace level charge in type."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
