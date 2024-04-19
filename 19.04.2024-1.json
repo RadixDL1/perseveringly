@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Wilson",
+    "age": 90,
+    "address": {
+        "street": "Lisa Manor",
+        "city": "Boyerland",
+        "state": "Massachusetts",
+        "zip": "49117"
+    },
+    "contact": {
+        "phone": "+1-459-242-9588",
+        "servicePhone": "800773318"
+    },
+    "birthday": "1935-14-03",
+    "ip": "22.171.252.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Current water country local more. Attack pattern want camera trouble week.\nEnergy education safe factor east option lawyer. Think should wind.",
+        "bio": "Choose contain Mrs raise wife.\nWind go to accept. Sing rest yeah wonder. Matter policy much message.\nOften TV piece put ground bed."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
