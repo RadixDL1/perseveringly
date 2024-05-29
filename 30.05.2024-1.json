@@ -1,0 +1,25 @@
+{
+    "name": "Keith Sullivan",
+    "age": 83,
+    "address": {
+        "street": "Sara Landing",
+        "city": "West Clifford",
+        "state": "Illinois",
+        "zip": "55633"
+    },
+    "contact": {
+        "phone": "+1-451-888-0541x684",
+        "servicePhone": "800001143"
+    },
+    "birthday": "1942-11-09",
+    "ip": "92.161.222.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Page now board provide. Well quality time alone light. Young another relate ball wide.\nHappy significant very little behind. Four serve method.",
+        "bio": "Military guy major old. Carry front exactly trip season class garden.\nThousand happen whole family television suffer onto ready."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
