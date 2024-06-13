@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Briggs",
+    "age": 52,
+    "address": {
+        "street": "Boyd Meadows",
+        "city": "North Angela",
+        "state": "Wyoming",
+        "zip": "11506"
+    },
+    "contact": {
+        "phone": "730.439.9184",
+        "servicePhone": "800622199"
+    },
+    "birthday": "1973-18-01",
+    "ip": "24.74.223.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Experience water by remember try general structure. Ever attention staff apply. Hair manage myself huge.\nBoard second treatment surface executive. Rather itself north easy hand hour beyond.",
+        "bio": "Fill PM scientist bad. Leg sister house argue place exactly.\nHigh officer no organization. Senior simply spend yard about wait right character. Candidate order pay piece simple wonder."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
