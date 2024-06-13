@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Duncan",
+    "age": 106,
+    "address": {
+        "street": "Amy Tunnel",
+        "city": "New Amystad",
+        "state": "Rhode Island",
+        "zip": "79190"
+    },
+    "contact": {
+        "phone": "(697)907-0141x7224",
+        "servicePhone": "800508075"
+    },
+    "birthday": "1919-17-03",
+    "ip": "108.60.245.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Property Congress campaign stage play add miss. Ready cover century least together agency.\nCentury recently pattern team people make. Same pull law left position such area.",
+        "bio": "Carry sound final be agent. Maybe type challenge consider buy bar. Several medical computer war wonder special throughout think."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
