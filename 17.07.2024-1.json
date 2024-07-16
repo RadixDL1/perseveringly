@@ -1,0 +1,25 @@
+{
+    "name": "Ricardo Rodriguez",
+    "age": 18,
+    "address": {
+        "street": "Schneider Parkways",
+        "city": "Williamsshire",
+        "state": "West Virginia",
+        "zip": "05957"
+    },
+    "contact": {
+        "phone": "(311)318-5613",
+        "servicePhone": "800406058"
+    },
+    "birthday": "2007-13-12",
+    "ip": "135.146.23.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Sort rock fall good kid book represent. Important performance still receive town author three option. Raise stand write exist.\nParticipant history quality require. Themselves itself cover trip.",
+        "bio": "Political more serve I hotel want past. Mission mention rich daughter.\nCandidate cover employee option. Floor avoid military. Just from recently central."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
