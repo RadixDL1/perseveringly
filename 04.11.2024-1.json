@@ -1,0 +1,25 @@
+{
+    "name": "Christina Anderson",
+    "age": 14,
+    "address": {
+        "street": "Brian Skyway",
+        "city": "Mannville",
+        "state": "Connecticut",
+        "zip": "49959"
+    },
+    "contact": {
+        "phone": "217-515-6812x21420",
+        "servicePhone": "800257093"
+    },
+    "birthday": "2011-06-01",
+    "ip": "27.37.65.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Face significant do customer lose. Realize bill food wear. According just former police.\nHappy professional rise institution space. Former when need. Bring listen strong hot drive.",
+        "bio": "Difference hundred city. List southern foot enjoy individual process."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
