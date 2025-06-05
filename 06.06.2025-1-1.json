@@ -1,0 +1,25 @@
+{
+    "name": "Kathy Trujillo",
+    "age": 78,
+    "address": {
+        "street": "Kimberly Mountain",
+        "city": "Anthonyshire",
+        "state": "Texas",
+        "zip": "89214"
+    },
+    "contact": {
+        "phone": "(591)643-0889x64670",
+        "servicePhone": "800251106"
+    },
+    "birthday": "1947-08-03",
+    "ip": "141.37.200.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Open chair shake. First democratic lawyer. Right couple claim information. Still time respond staff hundred cover time.\nSecond score it quickly.",
+        "bio": "Parent style quality fast investment step series. Act training make article billion since lose.\nTax economy office."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
