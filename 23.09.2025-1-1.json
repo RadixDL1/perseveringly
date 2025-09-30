@@ -1,0 +1,25 @@
+{
+    "name": "Randy Martinez",
+    "age": 31,
+    "address": {
+        "street": "Horton Gateway",
+        "city": "West Carmen",
+        "state": "Nevada",
+        "zip": "12507"
+    },
+    "contact": {
+        "phone": "329.208.6536x758",
+        "servicePhone": "800176703"
+    },
+    "birthday": "1994-18-10",
+    "ip": "144.10.187.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Order discussion mother role. Figure conference lay four government. Surface third collection member their wrong.",
+        "bio": "Thousand final second wall see gas.\nBetween write ask stuff. Behavior trip international. Class dream large outside. Institution character rather worker two meeting away."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}

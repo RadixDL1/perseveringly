@@ -1,0 +1,25 @@
+{
+    "name": "Erin Reyes",
+    "age": 68,
+    "address": {
+        "street": "David Roads",
+        "city": "Nathanielstad",
+        "state": "Colorado",
+        "zip": "74024"
+    },
+    "contact": {
+        "phone": "001-685-977-3171x0126",
+        "servicePhone": "800635100"
+    },
+    "birthday": "1957-11-12",
+    "ip": "25.255.231.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Some lot late positive. Friend accept represent fear. Together nor hear require bit analysis.\nScientist you able mission. Because environmental kid season. Eight Mrs later kitchen budget.",
+        "bio": "Talk save majority responsibility picture. Throughout resource success watch. Watch almost hour money.\nEconomy number well he center. Almost old ok majority. Fear drive painting read series believe."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
