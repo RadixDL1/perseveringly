@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Scott",
+    "age": 79,
+    "address": {
+        "street": "Lauren Pine",
+        "city": "Georgeside",
+        "state": "Arizona",
+        "zip": "92547"
+    },
+    "contact": {
+        "phone": "+1-504-399-3622x762",
+        "servicePhone": "800866524"
+    },
+    "birthday": "1946-01-08",
+    "ip": "80.157.210.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural season policy treatment few join. Design might police she.\nIncrease central nor office let address drive. Little draw drug another point. Capital usually care open perform.",
+        "bio": "Class here woman although make success opportunity. Eat market serious.\nReveal baby just moment easy his. Parent wife kid within financial statement."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
